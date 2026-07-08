@@ -1,0 +1,52 @@
+[
+    {
+        "id":1,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":2,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":3,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":4,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":5,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":6,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":7,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":8,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":9,
+        "name": 20,
+        "major":"Computer Science"
+    },
+    {
+        "id":10,
+        "name": 20,
+        "major":"Computer Science"
+    }
+]
